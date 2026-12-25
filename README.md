@@ -31,4 +31,10 @@ PORT=8788 ROOM_DIR=.rooms/parallel node host.js
 node --test
 ```
 
-玩法见 [使用说明](使用说明.md)，开发细节见 [开发交接](开发交接.md)，第三方许可见 [LICENSES.txt](LICENSES.txt)。
+玩法见 [使用说明](使用说明.md)，开发细节见 [开发交接](开发交接.md)。
+
+## 许可
+
+本项目的代码采用 [MIT 许可](LICENSE)，可以自由使用、修改和再发布，但要保留版权声明。
+`public` 里的图片和音频不在 MIT 许可范围内。
+字体、图标和 `vendor` 里的第三方组件沿用各自的许可，见 [LICENSES.txt](LICENSES.txt) 和 [cloudflared-LICENSE](vendor/cloudflared-LICENSE)。
