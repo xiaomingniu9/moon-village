@@ -1,0 +1,6 @@
+.rooms/
+# Third-party program, 38 MB. See README.md for where to get it.
+vendor/cloudflared
+.DS_Store
+*.log
+.env*

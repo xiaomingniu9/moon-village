@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#090e1e" />
+    <title>普通狼人杀 · 月隐狼村</title>
+    <link rel="icon" href="/wolf.svg" />
+    <link rel="stylesheet" href="/fonts.css" />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="preload" as="image" href="/hero.webp?v=2" />
+  </head>
+  <body>
+    <div class="landscape"></div>
+    <header>
+      <a class="logo" href="/"><img src="wolf.svg" alt="" />月隐狼村</a>
+      <nav>
+        <button id="sound" data-do="sound" class="circle"></button
+        ><button data-do="rules" id="rules"></button>
+      </nav>
+    </header>
+    <div id="network" hidden>连接中…</div>
+    <main id="app"></main>
+    <dialog id="dialog"></dialog>
+    <div id="toast" role="status"></div>
+    <audio id="music" preload="none" loop src="night.mp3?v=2"></audio>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
